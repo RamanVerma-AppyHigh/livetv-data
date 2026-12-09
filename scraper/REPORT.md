@@ -1,0 +1,451 @@
+# Scrape report (2026-12-08 18:46)
+
+- requests: {'ok': 12943, 'fail': 103, 'dead': 381, 'empty': 150}
+- files: 13093
+- size: 75.56 MB
+
+## URL hosts referenced
+
+- images.justwatch.com: 155321
+- i.ytimg.com: 52012
+- www.youtube.com: 41625
+- bit.ly: 38442
+- app.primevideo.com: 4374
+- www.netflix.com: 3914
+- play.google.com: 3747
+- www.instagram.com: 3711
+- twitter.com: 3600
+- www.facebook.com: 3587
+- tv.apple.com: 2859
+- m.media-amazon.com: 2651
+- www.discoveryplus.in: 1893
+- www.hotstar.com: 1593
+- ap2-prod-images.disco-api.com: 1580
+- drishti.xyz: 1561
+- vimoviesandtv.in: 1518
+- youtu.be: 1496
+- www.sunnxt.com: 1359
+- www.zee5.com: 1298
+- www.voot.com: 1111
+- jiocinema.com: 972
+- image.tmdb.org: 933
+- erosnow.com: 848
+- pbs.twimg.com: 735
+- www.imdb.com: 574
+- www.mxplayer.in: 560
+- itunes.apple.com: 551
+- www.zee5.com \n\nConnect with us on Social Media: \n- Facebook - https:: 516
+- goo.gl: 495
+- whatsapp.com: 432
+- yt3.ggpht.com: 380
+- www.hungama.com: 310
+- t.me: 292
+- instagram.com: 270
+- plus.google.com: 259
+- rb.gy: 255
+- lionsgateplay.com: 249
+- www.sonyliv.com: 212
+- shorturl.at: 181
+
+## Failed / dead requests
+
+- `games/stream_id=twitch_315234068464.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315605544017.json` dead 
+- `games/stream_id=twitch_315625219794.json` dead 
+- `games/stream_id=twitch_315643711848.json` dead 
+- `games/stream_id=twitch_315643761896.json` dead 
+- `games/stream_id=twitch_315643868904.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315652435923.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315652473427.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315687198185.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315707012586.json` dead 
+- `games/stream_id=twitch_315707033962.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315715731435.json` dead 
+- `games/stream_id=twitch_315715769323.json` dead 
+- `games/stream_id=twitch_315715787627.json` dead 
+- `games/stream_id=twitch_315728217452.json` dead 
+- `games/stream_id=twitch_315728312684.json` dead 
+- `games/stream_id=twitch_315755086317.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315755116013.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315755130989.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315976785265.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_315985164914.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316039762163.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316039850099.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316145880661.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316145968597.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316146070229.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316146145237.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316174387670.json` dead 
+- `games/stream_id=twitch_316174535126.json` dead 
+- `games/stream_id=twitch_316174808150.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316210154708.json` dead 
+- `games/stream_id=twitch_316210249044.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316701117815.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316701254903.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316870996706.json` dead 
+- `games/stream_id=twitch_316871226978.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316871401186.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316871515106.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316894061540.json` dead 
+- `games/stream_id=twitch_316894491364.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316894515428.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316894601572.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316912883427.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316913248483.json` dead 
+- `games/stream_id=twitch_316913346403.json` dead 
+- `games/stream_id=twitch_316913420515.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_316913628771.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317283194456.json` dead 
+- `games/stream_id=twitch_317283205720.json` dead 
+- `games/stream_id=twitch_317283245016.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317335902439.json` dead 
+- `games/stream_id=twitch_317336012775.json` dead 
+- `games/stream_id=twitch_317336167271.json` dead 
+- `games/stream_id=twitch_317336252007.json` dead 
+- `games/stream_id=twitch_317336271975.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317336382823.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317336547303.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317336783847.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317479660901.json` dead 
+- `games/stream_id=twitch_317479876965.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317479907301.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317479958629.json` dead 
+- `games/stream_id=twitch_317480493669.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317550633446.json` dead 
+- `games/stream_id=twitch_317550734566.json` dead 
+- `games/stream_id=twitch_317550857574.json` dead 
+- `games/stream_id=twitch_317551046374.json` dead 
+- `games/stream_id=twitch_317551376486.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317551465190.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317551465574.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317975823703.json` dead 
+- `games/stream_id=twitch_317975910615.json` dead 
+- `games/stream_id=twitch_317975955415.json` dead 
+- `games/stream_id=twitch_317976023255.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317976067031.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_317976226391.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318802275934.json` dead 
+- `games/stream_id=twitch_318802523870.json` dead 
+- `games/stream_id=twitch_318802661086.json` dead 
+- `games/stream_id=twitch_318802808926.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318803000926.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318855129308.json` dead 
+- `games/stream_id=twitch_318855456220.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318855636700.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318855739100.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318929557472.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_318929767008.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_319555507033.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_319555602521.json` fail HTTP 500: "failed due to list index out of range"
+- `games/stream_id=twitch_319615250906.json` dead 
+- `games/stream_id=twitch_319615521114.json` dead 
+- `games/stream_id=twitch_319615532250.json` dead 
+- `home/lang=English/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `home/lang=Hindi/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `home/lang=Kannada/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `home/lang=Marathi/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `home/lang=Punjabi/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `home/lang=Tamil/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `home/lang=Telugu/pageLocation=others.json` fail HTTP 500: "failed due to local variable 'data' referenced before assignment"
+- `movies/lang=English/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=English/movie_id=youtube_0WDzQaixPZ0.json` dead 
+- `movies/lang=English/movie_id=youtube_1jyy1vOb0aY.json` dead 
+- `movies/lang=English/movie_id=youtube_1lFk1LSsI_c.json` dead 
+- `movies/lang=English/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=English/movie_id=youtube_6mpAh0pLwXc.json` dead 
+- `movies/lang=English/movie_id=youtube_7ShXSRJzoTg.json` dead 
+- `movies/lang=English/movie_id=youtube_7bDVgItIEkU.json` dead 
+- `movies/lang=English/movie_id=youtube_7xBgLAIRlB4.json` dead 
+- `movies/lang=English/movie_id=youtube_AwZ8rtPfp0w.json` dead 
+- `movies/lang=English/movie_id=youtube_C3iEntI1QSg.json` dead 
+- `movies/lang=English/movie_id=youtube_CG74F3nrEY8.json` dead 
+- `movies/lang=English/movie_id=youtube_CX3B_DnNAQE.json` dead 
+- `movies/lang=English/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=English/movie_id=youtube_GhZufxyGO-E.json` dead 
+- `movies/lang=English/movie_id=youtube_MK_LOZP9OuM.json` dead 
+- `movies/lang=English/movie_id=youtube_O89OYouQ8HQ.json` dead 
+- `movies/lang=English/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=English/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=English/movie_id=youtube_OuXzl8OaZGg.json` dead 
+- `movies/lang=English/movie_id=youtube_PevondIYKlo.json` dead 
+- `movies/lang=English/movie_id=youtube_UDRnSD_psDw.json` dead 
+- `movies/lang=English/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=English/movie_id=youtube_YKUcE6Rj0i8.json` dead 
+- `movies/lang=English/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=English/movie_id=youtube_a9Kx1qiJMNE.json` dead 
+- `movies/lang=English/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=English/movie_id=youtube_dO4f8ppbrPM.json` dead 
+- `movies/lang=English/movie_id=youtube_emWNaMeizow.json` dead 
+- `movies/lang=English/movie_id=youtube_etJK0cAwsGM.json` dead 
+- `movies/lang=English/movie_id=youtube_j8w7DzNgShg.json` dead 
+- `movies/lang=English/movie_id=youtube_kEhauDrFOu0.json` dead 
+- `movies/lang=English/movie_id=youtube_kbsekv25ecw.json` dead 
+- `movies/lang=English/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=English/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=English/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=English/movie_id=youtube_rPLfCBKRO14.json` dead 
+- `movies/lang=English/movie_id=youtube_rhwt-L3Ow04.json` dead 
+- `movies/lang=English/movie_id=youtube_rvX7yIQAbGQ.json` dead 
+- `movies/lang=English/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_16yTeNBR_GU.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_4XtGjxOkaU0.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_4km-4leWyTI.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_4nf48k6SuWY.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_7xBgLAIRlB4.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_91z4h7i52tQ.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_AnXv_8JRP1k.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_AwZ8rtPfp0w.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_Bs4Xi3KsYaM.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_FdpnE1Z7ATk.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_GE1zd-zxOBs.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_Io_UtefOitc.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_M8_cYJy3B1Q.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_QZqZktfb36w.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_SIR5utAOnlQ.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_ViAV3SJvm4w.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_YKUcE6Rj0i8.json` dead 
+- `movies/lang=Hindi/movie_id=youtube__l_g47Z8N18.json` dead 
+- `movies/lang=Hindi/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_beHF6uxhzZA.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_cArqHplYbSA.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_emWNaMeizow.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_gpTl2Twme7A.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_imZa-fTB5cU.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_om6NoIB4uyA.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_p5AV3w7t2Dc.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_pAIyUgEfwsc.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_pqtBaxVKWu4.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_prJOFH-8YfM.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_q2uWgkQ8a9c.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_rvX7yIQAbGQ.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_tKqo-4qAeJA.json` dead 
+- `movies/lang=Hindi/movie_id=youtube_ye5HlqJtYKA.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_16yTeNBR_GU.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_AwZ8rtPfp0w.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_Bf2PypBIg54.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_EB-_xFNr2pg.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_Glt2p-dYqRY.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_H3aF3-UF4Qk.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_M_UkYQg_d5c.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_UDRnSD_psDw.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_WnlJx3StGLE.json` dead 
+- `movies/lang=Kannada/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_qxzrT0Mnn5E.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Kannada/movie_id=youtube_vA4NS_S8h1s.json` dead 
+- `movies/lang=Kannada/movie_id=yt_ipl_2021.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_1jyy1vOb0aY.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_1lFk1LSsI_c.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_23mezU1tOGQ.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_2Ty8cmYrEv4.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_2XAO0stqjwA.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_45OTzczp6po.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_4Uz8G9zqEnI.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_7wO7PtbSnGA.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_AXEk5FlLeBk.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_DZlOShVmpcY.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_DgfsnXSOeZk.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_FiH6LyAedX0.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_GolBCVCZmGI.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_IoDpN66-16s.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_Kgyo2tFRZl4.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_NDZg9yI-q9c.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_PevondIYKlo.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_QnRKVCsdzJQ.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_UDRnSD_psDw.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_VIkc3oJJUyw.json` dead 
+- `movies/lang=Marathi/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_a9Kx1qiJMNE.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_fTYYKLVd70g.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_gN00NZC39pA.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_hFO36nGA_wk.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_kA_wLW499h8.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_keDojHhSkMw.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_lcB0eg8VYg4.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_ovnqjRy_leI.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_pKMTbddFYio.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_prpbfqwCRuw.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_qGhLI2vT8V8.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_r_CrQmJG4EM.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_rvX7yIQAbGQ.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_tU26ZFW5N1E.json` dead 
+- `movies/lang=Marathi/movie_id=youtube_zFd0cP9HH1I.json` dead 
+- `movies/lang=Marathi/movie_id=yt_ipl_2021.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_-FG3UGlw2-Y.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_16yTeNBR_GU.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_4XtGjxOkaU0.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_5s8MEv-bWG8.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_6Tff7q8LV6Q.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_7bDVgItIEkU.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_AwZ8rtPfp0w.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_CX3B_DnNAQE.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_D-aSKCyfMAg.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_DN9YY6OWY_I.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_E3QYrHGiloE.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_GE1zd-zxOBs.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_GE3VO4lpURo.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_Hr20rgyC6hc.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_IH2l_1gfYk0.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_Ik0vsvlweJQ.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_NVKQ4-J3oCw.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_O89OYouQ8HQ.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_ORZZtp8-x2s.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_PevondIYKlo.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_Q0CloznhS98.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_UDRnSD_psDw.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_a9Kx1qiJMNE.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_bvNonoGTjgw.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_cCcXR33bOeY.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_dEbboUfZUcA.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_dyDdJbAx4Z8.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_e-wcqIJ_6-k.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_eM_xmh1DL60.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_iYhGaaGBzuc.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=Punjabi/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Punjabi/movie_id=yt_ipl_2021.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_064PexPCYdU.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_0WDzQaixPZ0.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_2qYFV5iK1OQ.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_5LOY6zqgnGk.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_6jJgSAqZTeM.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_7oIObTAYX70.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_9hEFW71S1Ts.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_AXEk5FlLeBk.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_DgfsnXSOeZk.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_FHSE5NJPRUk.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_Ks97GygJre0.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_U3RRnOLfYM0.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=Tamil/movie_id=youtube__nx-YudRqyA.json` dead 
+- `movies/lang=Tamil/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_a9Kx1qiJMNE.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_bHKWl99OdO0.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_cwbDAhE9XHE.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_iYhGaaGBzuc.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_ljmH4D_CPI4.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_om6NoIB4uyA.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_omTdRTR75Jg.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_rO9r9vnSRSE.json` dead 
+- `movies/lang=Tamil/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Tamil/movie_id=yt_ipl_2021.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_01Xh6FaC0Bw.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_6FI6l0AdZIM.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_Dh9V59_fDhc.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_GE3VO4lpURo.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_L63JZsiBtk8.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_OLDHNSilk9E.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_OOEFcSD0EhE.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_PevondIYKlo.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_RboT-EhyqY0.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_UDRnSD_psDw.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_UX0eYXM0dS0.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_ViAV3SJvm4w.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_WOnOgBPQZQA.json` dead 
+- `movies/lang=Telugu/movie_id=youtube__al_JsWHYD0.json` dead 
+- `movies/lang=Telugu/movie_id=youtube__rOj_rMcGNg.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_a9Kx1qiJMNE.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_bXsbxiwZda0.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_juOig09a1-8.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_lfq1j2kEkbE.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_m-We-d58aO4.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_m60pChOyeVE.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_qdz_wO4YJFU.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_r_CrQmJG4EM.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_sVkBk-HIgqw.json` dead 
+- `movies/lang=Telugu/movie_id=youtube_vbPD7DxkIPM.json` dead 
+- `ott-series/lang=English/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `ott-series/lang=Hindi/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `ott-series/lang=Kannada/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `ott-series/lang=Marathi/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `ott-series/lang=Punjabi/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `ott-series/lang=Tamil/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `ott-series/lang=Telugu/series_id=jw_ts67424.json` fail HTTP 500: "failed due to Sample larger than population or is negative"
+- `posts/key_id=youtube_-6zJuR5zC9g/lang=Telugu.json` dead 
+- `posts/key_id=youtube_03Lq2Wov0co/lang=Telugu.json` dead 
+- `posts/key_id=youtube_1s4Y1Nb_MNQ/lang=Kannada.json` dead 
+- `posts/key_id=youtube_2EbhyV-l0mM/lang=Telugu.json` dead 
+- `posts/key_id=youtube_4-cE9odNQwc/lang=Kannada.json` dead 
+- `posts/key_id=youtube_4V1WngCI5Yk/lang=Telugu.json` dead 
+- `posts/key_id=youtube_4ZYHkvOK-tE/lang=Hindi.json` dead 
+- `posts/key_id=youtube_4pxqO_AfGtc/lang=Telugu.json` dead 
+- `posts/key_id=youtube_7a5yctBkPsQ/lang=Punjabi.json` dead 
+- `posts/key_id=youtube_93J3-Dv9UtY/lang=Kannada.json` dead 
+- `posts/key_id=youtube_B7MN08LyETU/lang=Hindi.json` dead 
+- `posts/key_id=youtube_B7eJYdjx87o/lang=Hindi.json` dead 
+- `posts/key_id=youtube_B981fARPB_I/lang=English.json` dead 
+- `posts/key_id=youtube_BMh4rhnnTcY/lang=English.json` dead 
+- `posts/key_id=youtube_BhaaUfJckpI/lang=Telugu.json` dead 
+- `posts/key_id=youtube_BlglAwdulpE/lang=Tamil.json` dead 
+- `posts/key_id=youtube_CJio-ErXA4Q/lang=Telugu.json` dead 
+- `posts/key_id=youtube_CwtSlJiNbVk/lang=Marathi.json` dead 
+- `posts/key_id=youtube_E3lL0ioSmy8/lang=Tamil.json` dead 
+- `posts/key_id=youtube_E9C1KMo2YZ0/lang=Kannada.json` dead 
+- `posts/key_id=youtube_FaJBaNFcK5g/lang=Telugu.json` dead 
+- `posts/key_id=youtube_FfGOXRzqNLU/lang=Hindi.json` dead 
+- `posts/key_id=youtube_G9_RI38HAXw/lang=Kannada.json` dead 
+- `posts/key_id=youtube_Hgw_Fl51bZ4/lang=Hindi.json` dead 
+- `posts/key_id=youtube_IbZ-4gtEFek/lang=Kannada.json` dead 
+- `posts/key_id=youtube_IrBeyZsXcWQ/lang=Kannada.json` dead 
+- `posts/key_id=youtube_JR3V2n8zIO0/lang=Tamil.json` dead 
+- `posts/key_id=youtube_Ls8xYIGNH_g/lang=Telugu.json` dead 
+- `posts/key_id=youtube_M7RSfO-68WU/lang=Punjabi.json` dead 
+- `posts/key_id=youtube_N1MheWaOnGs/lang=Marathi.json` dead 
+- `posts/key_id=youtube_NltbuzVYJb0/lang=Kannada.json` dead 
+- `posts/key_id=youtube_NwBOFNnetJ8/lang=Tamil.json` dead 
+- `posts/key_id=youtube_PgeVlM6sYoU/lang=English.json` dead 
+- `posts/key_id=youtube_PgeVlM6sYoU/lang=Hindi.json` dead 
+- `posts/key_id=youtube_PwjwxVkZf_A/lang=Punjabi.json` dead 
+- `posts/key_id=youtube_PzzCwyFA8Jk/lang=Kannada.json` dead 
